@@ -19,7 +19,7 @@ Pau
 pau@wsl:~$ ./about_me.sh
 > Role: Backend & AI Developer
 > Focus: Building efficient and scalable architectures
-> Stack: Python, FastAPI, AWS, C#, AWS
+> Stack: Python, FastAPI, AWS, C#
 > Exploring: AI, Multi-Agent Systems & Data Engineering
 > Motto: "Experiment, fail, learn — coding style."
 pau@wsl:~$ █
